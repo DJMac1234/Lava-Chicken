@@ -69,5 +69,6 @@ color = Color(0.15686275, 0.61960787, 1, 1)
 tile_map_data = PackedByteArray("AAADAAUAAQAAAAAAAAAEAAUAAQAAAAAAAAAFAAUAAQAAAAAAAAAGAAUAAQAAAAAAAAAHAAUAAQAAAAAAAAACAAQAAQAAAAAAAAABAAMAAQAAAAAAAAAAAAIAAQAAAAAAAAD//wEAAQAAAAAAAAD+/wAAAQAAAAAAAAD9////AQAAAAAAAAD///3/AQAAAAAAAAAAAPz/AQAAAAAAAAABAPv/AQAAAAAAAAACAPr/AQAAAAAAAAADAPn/AQAAAAAAAAAEAPj/AQAAAAAAAAA=")
 tile_set = SubResource("TileSet_t12ws")
 
-[node name="lavaObj" parent="TileMapLayer" unique_id=2140331440 instance=ExtResource("5_iywne")]
-position = Vector2(59, 54)
+[node name="lavaObj" parent="." unique_id=2140331440 instance=ExtResource("5_iywne")]
+texture_repeat = 2
+position = Vector2(72, 263)
