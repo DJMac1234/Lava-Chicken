@@ -1,26 +1,13 @@
 [gd_scene format=3 uid="uid://6w0n63mxmbn8"]
 
-[ext_resource type="Texture2D" uid="uid://dtrhlmnm72xhp" path="res://Assets/Grass.png" id="1_4ietx"]
-[ext_resource type="Texture2D" uid="uid://dsd8rl6u1io73" path="res://Assets/Dirt.png" id="2_vtqgk"]
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_dw5bm"]
-size = Vector2(16, 16)
+[ext_resource type="PackedScene" uid="uid://bwwd3ic7b3mx5" path="res://levelInserts/grass.tscn" id="1_vtqgk"]
+[ext_resource type="PackedScene" uid="uid://ddkem278ckdgv" path="res://levelInserts/dirt.tscn" id="2_28feh"]
 
 [node name="PuzzleType1" type="Node2D" unique_id=1202026850]
 
-[node name="Grass" type="StaticBody2D" parent="." unique_id=861695049]
+[node name="Grass" parent="." unique_id=495671697 instance=ExtResource("1_vtqgk")]
 
-[node name="Sprite2D" type="Sprite2D" parent="Grass" unique_id=1585589708]
-texture = ExtResource("1_4ietx")
+[node name="Dirt" parent="." unique_id=380371334 instance=ExtResource("2_28feh")]
+position = Vector2(21, 7)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Grass" unique_id=846922188]
-shape = SubResource("RectangleShape2D_dw5bm")
-
-[node name="Dirt" type="StaticBody2D" parent="." unique_id=2130513625]
-position = Vector2(21, 0)
-
-[node name="Sprite2D" type="Sprite2D" parent="Dirt" unique_id=50965575]
-texture = ExtResource("2_vtqgk")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Dirt" unique_id=1724141716]
-shape = SubResource("RectangleShape2D_dw5bm")
+[node name="Grass2" parent="." unique_id=1059296298 instance=ExtResource("1_vtqgk")]
