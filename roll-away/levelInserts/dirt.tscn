@@ -1,16 +1,12 @@
 [gd_scene format=3 uid="uid://ddkem278ckdgv"]
 
-[ext_resource type="Texture2D" uid="uid://dsd8rl6u1io73" path="res://Assets/Dirt.png" id="1_ove2p"]
+[ext_resource type="Texture2D" uid="uid://d2vkbobxm5v2b" path="res://Assets/Texture/Single Textures/Grass.png" id="1_ove2p"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_dw5bm"]
-size = Vector2(16, 16)
+[node name="objects" type="Node2D" unique_id=1616659192]
 
-[node name="Dirt" type="StaticBody2D" unique_id=380371334]
+[node name="Grass" type="StaticBody2D" parent="." unique_id=1036890168]
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1599653396]
-position = Vector2(-13, 16)
+[node name="Sprite2D" type="Sprite2D" parent="Grass" unique_id=765112645]
 texture = ExtResource("1_ove2p")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1603870352]
-position = Vector2(-13, 16)
-shape = SubResource("RectangleShape2D_dw5bm")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Grass" unique_id=471632654]
