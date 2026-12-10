@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://c6kcts1p4shd"]
+
+[ext_resource type="Script" uid="uid://dvget3f6gdrie" path="res://scenes/lava_obj.gd" id="1_jr0km"]
+[ext_resource type="Texture2D" uid="uid://c6cxc1naqwhhh" path="res://Assets/Texture/Single Textures/Lava sprite.png" id="2_je7ff"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oi301"]
+
+[node name="lavaObj" type="Area2D" unique_id=2140331440]
+z_index = 100
+script = ExtResource("1_jr0km")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2030246956]
+scale = Vector2(0.31, 0.31)
+texture = ExtResource("2_je7ff")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=556120319]
+shape = SubResource("RectangleShape2D_oi301")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

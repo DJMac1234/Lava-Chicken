@@ -1,0 +1,38 @@
+extends Area2D
+var riseSpeed = 1
+var speedMultiplier = 1
+var count = 0
+var direction_ = 1
+var death = false
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	if death:
+		return
+	
+	speedMultiplier += 0.2 * delta
+	
+	position.y -= riseSpeed * speedMultiplier * delta
+
+	if count < 500:
+		position.x += 2 * delta * direction_
+		count +=1
+	elif direction_ == 1:
+		direction_ = -1
+		count = 0
+	else:
+		direction_ = 1
+		count = 0
+	
+
+
+func _on_body_entered(body: Node2D) -> void:
+	if body is CharacterBody2D:
+		print("TOUCHED LAVA")
+		body.death = true
+		body.get_node("AnimatedSprite2D").play("burn")
