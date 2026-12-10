@@ -41,7 +41,7 @@ animations = [{
 [sub_resource type="CircleShape2D" id="CircleShape2D_fbiu2"]
 radius = 5.0
 
-[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1165147559]
+[node name="Player" type="CharacterBody2D" unique_id=1165147559]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1657685791]
 position = Vector2(0, -16)
