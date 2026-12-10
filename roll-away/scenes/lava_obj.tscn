@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://c6cxc1naqwhhh" path="res://Assets/Texture/Single Textures/Lava sprite.png" id="2_je7ff"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_oi301"]
-size = Vector2(1002, 301)
+size = Vector2(2993, 301)
 
 [node name="lavaObj" type="Area2D" unique_id=2140331440]
 z_index = 100
@@ -15,10 +15,10 @@ texture_repeat = 2
 position = Vector2(-9.999999, -9.999999)
 texture = ExtResource("2_je7ff")
 region_enabled = true
-region_rect = Rect2(1000, 300, 1000, 300)
+region_rect = Rect2(3000, 300, 3000, 300)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=556120319]
-position = Vector2(-9, -11.5)
+position = Vector2(-11.5, -11.5)
 shape = SubResource("RectangleShape2D_oi301")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

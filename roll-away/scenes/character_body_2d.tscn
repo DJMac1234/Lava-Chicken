@@ -107,6 +107,21 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_inrnk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_el37e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_inrnk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_el37e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_inrnk")
+}, {
+"duration": 1.0,
+"texture": null
 }],
 "loop": 0,
 "name": &"burn",
@@ -133,14 +148,16 @@ animations = [{
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_dn4c7"]
-radius = 12.0
-height = 24.0
+radius = 6.0
+height = 12.0
 
 [node name="Player" type="CharacterBody2D" unique_id=1165147559]
+z_index = 101
 script = ExtResource("1_g2brh")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1657685791]
 position = Vector2(0, -16)
+scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_fbiu2")
 animation = &"burn"
 autoplay = "idle"

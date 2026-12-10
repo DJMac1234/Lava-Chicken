@@ -20,7 +20,7 @@ func _process(delta: float) -> void:
 	position.y -= riseSpeed * speedMultiplier * delta
 
 	if count < 500:
-		position.x += 2 * delta * direction_
+		position.x += 4 * delta * direction_
 		count +=1
 	elif direction_ == 1:
 		direction_ = -1
