@@ -1,5 +1,5 @@
 extends Area2D
-var riseSpeed = 1
+var initialRiseSpeed = 30
 var speedMultiplier = 1
 var count = 0
 var direction_ = 1
@@ -14,10 +14,10 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if death:
 		return
+		speedMultiplier += 0.2 * delta
+
 	
-	speedMultiplier += 0.2 * delta
-	
-	position.y -= riseSpeed * speedMultiplier * delta
+	position.y -= (initialRiseSpeed + speedMultiplier) * delta
 
 	if count < 500:
 		position.x += 4 * delta * direction_

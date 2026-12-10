@@ -182,7 +182,7 @@ sources/8 = SubResource("TileSetAtlasSource_kvuet")
 [node name="Game" type="Node2D" unique_id=1187540662]
 
 [node name="CharacterBody2D" parent="." unique_id=1165147559 instance=ExtResource("1_uwrxv")]
-position = Vector2(62, -21)
+position = Vector2(200, -2874)
 
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1829497379]
 position = Vector2(0, -10)
