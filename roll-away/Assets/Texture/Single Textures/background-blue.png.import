@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://5d7luxgc13eo"
-path="res://.godot/imported/Chicken House.png-2a39bd158bad58ec53a54db77dc41e53.ctex"
+uid="uid://cfp5c7stkgnc2"
+path="res://.godot/imported/background-blue.png-6226730abbd6c89f70010f45f0ee0527.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Chicken House.png"
-dest_files=["res://.godot/imported/Chicken House.png-2a39bd158bad58ec53a54db77dc41e53.ctex"]
+source_file="res://Assets/Texture/Single Textures/background-blue.png"
+dest_files=["res://.godot/imported/background-blue.png-6226730abbd6c89f70010f45f0ee0527.ctex"]
 
 [params]
 
