@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://dw4qichuvn6yq"
-path="res://.godot/imported/Coins.wav-688f6644bf70756fae22dd4596e2d904.sample"
+path="res://.godot/imported/Coins.wav-301d6f4d9e96b2016894b66efeb68b6c.sample"
 
 [deps]
 
-source_file="res://Assets/Audio/Coins.wav"
-dest_files=["res://.godot/imported/Coins.wav-688f6644bf70756fae22dd4596e2d904.sample"]
+source_file="res://assets/Audio/Coins.wav"
+dest_files=["res://.godot/imported/Coins.wav-301d6f4d9e96b2016894b66efeb68b6c.sample"]
 
 [params]
 

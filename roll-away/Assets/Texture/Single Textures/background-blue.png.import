@@ -3,15 +3,24 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cfp5c7stkgnc2"
+<<<<<<< Updated upstream:roll-away/Assets/Texture/Single Textures/background-blue.png.import
 path="res://.godot/imported/background-blue.png-6226730abbd6c89f70010f45f0ee0527.ctex"
+=======
+path="res://.godot/imported/background-blue.png-30b2e1b36fe72fc2b189e0d35413e273.ctex"
+>>>>>>> Stashed changes:roll-away/Assets/background-blue.png.import
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
+<<<<<<< Updated upstream:roll-away/Assets/Texture/Single Textures/background-blue.png.import
 source_file="res://Assets/Texture/Single Textures/background-blue.png"
 dest_files=["res://.godot/imported/background-blue.png-6226730abbd6c89f70010f45f0ee0527.ctex"]
+=======
+source_file="res://assets/background-blue.png"
+dest_files=["res://.godot/imported/background-blue.png-30b2e1b36fe72fc2b189e0d35413e273.ctex"]
+>>>>>>> Stashed changes:roll-away/Assets/background-blue.png.import
 
 [params]
 

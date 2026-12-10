@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ce8iqtuwnarrn"
-path="res://.godot/imported/Lava sprite.png-7381787299a7c20548698349f48b01a4.ctex"
+path="res://.godot/imported/Lava sprite.png-83278b5ea07aadc5fa3c25fe1db34797.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Texture/Single Textures/Lava sprite.png"
-dest_files=["res://.godot/imported/Lava sprite.png-7381787299a7c20548698349f48b01a4.ctex"]
+source_file="res://assets/Texture/Single Textures/Lava sprite.png"
+dest_files=["res://.godot/imported/Lava sprite.png-83278b5ea07aadc5fa3c25fe1db34797.ctex"]
 
 [params]
 

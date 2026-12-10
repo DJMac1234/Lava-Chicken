@@ -3,15 +3,24 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dbneja243r227"
+<<<<<<< Updated upstream:roll-away/Assets/Texture/Sprite Sheets/Chicken Brown Bread.png.import
 path="res://.godot/imported/Chicken Brown Bread.png-905e98819e3ca2c33d54da559c7c143e.ctex"
+=======
+path="res://.godot/imported/Chicken Brown Bread.png-3edd743ebbf21d72a3ddf52e5ee288c1.ctex"
+>>>>>>> Stashed changes:roll-away/Assets/Chicken Brown Bread.png.import
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
+<<<<<<< Updated upstream:roll-away/Assets/Texture/Sprite Sheets/Chicken Brown Bread.png.import
 source_file="res://Assets/Texture/Sprite Sheets/Chicken Brown Bread.png"
 dest_files=["res://.godot/imported/Chicken Brown Bread.png-905e98819e3ca2c33d54da559c7c143e.ctex"]
+=======
+source_file="res://assets/Chicken Brown Bread.png"
+dest_files=["res://.godot/imported/Chicken Brown Bread.png-3edd743ebbf21d72a3ddf52e5ee288c1.ctex"]
+>>>>>>> Stashed changes:roll-away/Assets/Chicken Brown Bread.png.import
 
 [params]
 

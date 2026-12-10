@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b8x6ytouovkjs"
-path="res://.godot/imported/chicki.png-b3edc941d700999fdcbd6cb328e01374.ctex"
+path="res://.godot/imported/chicki.png-4242262cd01013cc67324f34d833701f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Texture/Sprite Sheets/chicki.png"
-dest_files=["res://.godot/imported/chicki.png-b3edc941d700999fdcbd6cb328e01374.ctex"]
+source_file="res://assets/Texture/Sprite Sheets/chicki.png"
+dest_files=["res://.godot/imported/chicki.png-4242262cd01013cc67324f34d833701f.ctex"]
 
 [params]
 
