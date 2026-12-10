@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bkiobk0s8ieym"]
 
 [ext_resource type="Script" uid="uid://fcb3cwpjwtqi" path="res://player.gd" id="1_g2brh"]
-[ext_resource type="Texture2D" uid="uid://b8x6ytouovkjs" path="res://Assets/Texture/Sprite Sheets/chicki.png" id="2_g2brh"]
+[ext_resource type="Texture2D" uid="uid://dauhjfvk4r4s5" path="res://Assets/Texture/Sprite Sheets/chicki.png" id="2_g2brh"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_dn4c7"]
 atlas = ExtResource("2_g2brh")
@@ -26,7 +26,7 @@ animations = [{
 }]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_fbiu2"]
-radius = 5.0
+radius = 9.0
 
 [node name="Player" type="CharacterBody2D" unique_id=1165147559]
 script = ExtResource("1_g2brh")
@@ -39,5 +39,5 @@ autoplay = "idle"
 speed_scale = 0.45
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1091674569]
-position = Vector2(0, -10)
+position = Vector2(1, -13)
 shape = SubResource("CircleShape2D_fbiu2")
