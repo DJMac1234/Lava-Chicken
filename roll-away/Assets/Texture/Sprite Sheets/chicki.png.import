@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dtrhlmnm72xhp"
-path="res://.godot/imported/Grass.png-09595ac432dada4320fe75d2e4264f41.ctex"
+uid="uid://b8x6ytouovkjs"
+path="res://.godot/imported/chicki.png-4242262cd01013cc67324f34d833701f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Grass.png"
-dest_files=["res://.godot/imported/Grass.png-09595ac432dada4320fe75d2e4264f41.ctex"]
+source_file="res://assets/Texture/Sprite Sheets/chicki.png"
+dest_files=["res://.godot/imported/chicki.png-4242262cd01013cc67324f34d833701f.ctex"]
 
 [params]
 

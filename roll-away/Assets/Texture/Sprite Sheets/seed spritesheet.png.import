@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cfp5c7stkgnc2"
-path="res://.godot/imported/background-blue.png-427647641e991f3d71f633c370589078.ctex"
+uid="uid://b6ur7nyt5xb07"
+path="res://.godot/imported/seed spritesheet.png-a95749b8b9bd77ffac2621621c4640f6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/background-blue.png"
-dest_files=["res://.godot/imported/background-blue.png-427647641e991f3d71f633c370589078.ctex"]
+source_file="res://assets/Texture/Sprite Sheets/seed spritesheet.png"
+dest_files=["res://.godot/imported/seed spritesheet.png-a95749b8b9bd77ffac2621621c4640f6.ctex"]
 
 [params]
 
