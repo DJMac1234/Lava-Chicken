@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://b8o40huul5pic" path="res://Assets/Texture/Single Textures/Grass.png" id="3_p57ef"]
 [ext_resource type="Texture2D" uid="uid://c6cxc1naqwhhh" path="res://Assets/Texture/Single Textures/Lava sprite.png" id="4_u5sy4"]
 [ext_resource type="Texture2D" uid="uid://bxdvk257tgnsc" path="res://Assets/Texture/Single Textures/tree.png" id="5_gee14"]
+[ext_resource type="AudioStream" uid="uid://m73dm4jhs3eq" path="res://temp assets/music/time_for_adventure.mp3" id="6_p57ef"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0tnpc"]
 texture = ExtResource("2_iywne")
@@ -92,3 +93,7 @@ color = Color(0.15686275, 0.61960787, 1, 1)
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1153331097]
 tile_map_data = PackedByteArray("AAACAAUAAQAAAAAAAAADAAUAAQAAAAAAAAAEAAUAAQAAAAAAAAAFAAUAAQAAAAAAAAAGAAUAAQAAAAAAAAAHAAUAAQAAAAAAAAA=")
 tile_set = SubResource("TileSet_t12ws")
+
+[node name="TimeForAdventure" type="AudioStreamPlayer2D" parent="." unique_id=244142185]
+position = Vector2(32, 53)
+stream = ExtResource("6_p57ef")
