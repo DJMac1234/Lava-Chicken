@@ -2,26 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-<<<<<<< HEAD:roll-away/Assets/John Ball Airborn.png.import
-uid="uid://360jej8ja6ip"
-path="res://.godot/imported/John Ball Airborn.png-b7f58b76b8a149ada56d49cb931bd65c.ctex"
-=======
 uid="uid://dtrhlmnm72xhp"
-path="res://.godot/imported/Grass.png-09595ac432dada4320fe75d2e4264f41.ctex"
->>>>>>> cd10c063c7df371afad8e856c9853f4771d02c3c:roll-away/Assets/Grass.png.import
+path="res://.godot/imported/Grass.png-dd5cb87a98b967a0aae631f5db6acd40.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-<<<<<<< HEAD:roll-away/Assets/John Ball Airborn.png.import
-source_file="res://assets/John Ball Airborn.png"
-dest_files=["res://.godot/imported/John Ball Airborn.png-b7f58b76b8a149ada56d49cb931bd65c.ctex"]
-=======
-source_file="res://Assets/Grass.png"
-dest_files=["res://.godot/imported/Grass.png-09595ac432dada4320fe75d2e4264f41.ctex"]
->>>>>>> cd10c063c7df371afad8e856c9853f4771d02c3c:roll-away/Assets/Grass.png.import
+source_file="res://assets/Grass.png"
+dest_files=["res://.godot/imported/Grass.png-dd5cb87a98b967a0aae631f5db6acd40.ctex"]
 
 [params]
 
