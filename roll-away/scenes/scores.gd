@@ -2,6 +2,7 @@ extends CanvasLayer
 @onready var counterLabel: Label = $CounterLabel
 @onready var player: CharacterBody2D = $"../CharacterBody2D"
 
+
 var initialHeight: float = 0.0
 var currentHeight: float = 0.0
 var heightDiff: int = 0
@@ -23,4 +24,4 @@ func _process(delta: float) -> void:
 		heighestDiff = heightDiff
 	score = int(heighestDiff/16)
 	
-	counterLabel.text = "score: "+str(score)+"\n"
+	counterLabel.text = "Score: "+str(score)+"\nCoins: "+str(player.coinCount)

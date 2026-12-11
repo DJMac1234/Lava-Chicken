@@ -1,9 +1,11 @@
 extends CharacterBody2D
 
 
-const SPEED = 130.0
+var multiplier = 1
+var SPEED = 130.0 * multiplier 
 const JUMP_VELOCITY = -300.0
 var death = false
+
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
@@ -23,7 +25,7 @@ func _physics_process(delta: float) -> void:
 	var direction := Input.get_axis("ui_left", "ui_right")
 	if direction:
 		$AnimatedSprite2D.play("Run")
-		velocity.x = direction * SPEED
+		velocity.x = direction * SPEED 
 		
 	else:
 		
