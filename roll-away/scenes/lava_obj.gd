@@ -1,5 +1,5 @@
 extends Area2D
-var initialRiseSpeed = 30
+var initialRiseSpeed = 5
 var speedMultiplier = 1
 var count = 0
 var direction_ = 1

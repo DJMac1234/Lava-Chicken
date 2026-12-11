@@ -28,9 +28,9 @@ func _physics_process(delta: float) -> void:
 	else:
 		
 		velocity.x = move_toward(velocity.x, 0, SPEED)
-	if velocity.x > 1:
+	if velocity.x > 0:
 		$AnimatedSprite2D.flip_h = true
-	else:
+	elif velocity.x < 0:
 		$AnimatedSprite2D.flip_h = false
 			
 	if velocity.y != 0:

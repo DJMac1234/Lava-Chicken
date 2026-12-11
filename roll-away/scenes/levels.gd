@@ -12,6 +12,6 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if player.global_position.y < (-400*levelNumber):
 		var level = preload("res://levelInserts/LevelType1.tscn").instantiate()
-		level.position = Vector2(0, (-464+(-1264*levelNumber)))
+		level.position = Vector2(0, (-464+(-1248*levelNumber)))
 		add_child(level)
 		levelNumber += 1 
