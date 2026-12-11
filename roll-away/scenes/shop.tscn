@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://c0kgrl6p7sns3"]
+
+[ext_resource type="Script" uid="uid://xmrg0mof5o5p" path="res://scenes/shop.gd" id="1_xfvoa"]
+[ext_resource type="Texture2D" uid="uid://bjmipwh178dr2" path="res://Assets/Texture/Single Textures/shop.png" id="2_1l46r"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_a1s2w"]
+size = Vector2(25, 24)
+
+[node name="shop" type="Area2D" unique_id=153295551]
+script = ExtResource("1_xfvoa")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1600855301]
+texture = ExtResource("2_1l46r")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2034393868]
+position = Vector2(0.5, 4)
+shape = SubResource("RectangleShape2D_a1s2w")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
