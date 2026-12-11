@@ -1,7 +1,8 @@
 extends CharacterBody2D
 
 
-const SPEED = 130.0
+var multiplier = 1
+var SPEED = 130.0 * multiplier 
 const JUMP_VELOCITY = -300.0
 var death = false
 var coin_count = 0
@@ -44,6 +45,7 @@ func _physics_process(delta: float) -> void:
 		$AnimatedSprite2D.play("idle")
 	
 	move_and_slide()
+	
 func add_coin():
 	coin_count += 1
 	print("Coins: ", coin_count)
