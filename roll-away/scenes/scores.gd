@@ -7,8 +7,9 @@ var initialHeight: float = 0.0
 var currentHeight: float = 0.0
 var heightDiff: int = 0
 var heighestDiff: int = 0
-var score: int = 0
 
+var score: int = 0
+var coinCount = 0
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	initialHeight = -1*player.global_position.y
@@ -24,4 +25,4 @@ func _process(delta: float) -> void:
 		heighestDiff = heightDiff
 	score = int(heighestDiff/16)
 	
-	counterLabel.text = "Score: "+str(score)+"\nCoins: "+str(player.coinCount)
+	counterLabel.text = "Score: "+str(score)+"\nCoins: "+str(coinCount)
