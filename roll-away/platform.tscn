@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://br4cha16kgj3w"]
+
+[ext_resource type="Script" uid="uid://d0pdveawgd7uo" path="res://platform.gd" id="1_s8bxr"]
+[ext_resource type="Texture2D" uid="uid://dumewhh125koq" path="res://Assets/Texture/Single Textures/platform.png" id="2_s8bxr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7mpbo"]
+size = Vector2(110, 11)
+
+[node name="Platform" type="AnimatableBody2D" unique_id=306618325 groups=["platform"]]
+script = ExtResource("1_s8bxr")
+
+[node name="PLATFORM" type="Sprite2D" parent="." unique_id=962022118]
+z_index = -1
+position = Vector2(2.861023e-06, 2.3841858e-07)
+scale = Vector2(3.4375, 0.37499997)
+texture = ExtResource("2_s8bxr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1022064806]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_7mpbo")

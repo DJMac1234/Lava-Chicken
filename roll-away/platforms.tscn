@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://4egb6s3kfo2v"]
+
+[ext_resource type="PackedScene" uid="uid://br4cha16kgj3w" path="res://platform.tscn" id="2_6a4s0"]
+
+[sub_resource type="GDScript" id="GDScript_y362q"]
+script/source = "extends Node
+
+@export var platforms: Array[PackedScene]
+
+@onready var marker: Marker2D = $Marker2D
+
+func _on_timer_timeout() -> void:
+	var random_platform: PackedScene = platforms.pick_random()
+	var random_platform_instance: Node = random_platform.instantiate()
+	add_child(random_platform_instance)
+	
+	random_platform_instance.global_position = marker.global_position
+	random_platform_instance.global_position.y += randf_range(-100, 100)
+
+
+	
+"
+
+[node name="Node2D" type="Node2D" unique_id=1276145374]
+
+[node name="Platform" type="StaticBody2D" parent="." unique_id=1240442360]
+
+[node name="Sprite2D" type="Sprite2D" parent="Platform" unique_id=188560107]
+
+[node name="PlatformSpawner" type="Node" parent="Platform/Sprite2D" unique_id=540586227]
+script = SubResource("GDScript_y362q")
+platforms = Array[PackedScene]([ExtResource("2_6a4s0")])
+
+[node name="Marker2D" type="Marker2D" parent="Platform/Sprite2D/PlatformSpawner" unique_id=549170787]
+
+[node name="Timer" type="Timer" parent="Platform/Sprite2D/PlatformSpawner/Marker2D" unique_id=1366380652]
+autostart = true
+
+[connection signal="timeout" from="Platform/Sprite2D/PlatformSpawner/Marker2D/Timer" to="Platform/Sprite2D/PlatformSpawner" method="_on_timer_timeout"]
