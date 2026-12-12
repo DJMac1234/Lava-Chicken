@@ -19,7 +19,7 @@ func _physics_process(delta: float) -> void:
 		velocity.y = jump_velocity
 
 	var current_speed: float = minf(
-		base_speed + float(GameData.multiplier - 1) * speed_per_clock,
+		base_speed + float(Gamedata.multiplier - 1) * speed_per_clock,
 		max_speed
 	)
 
@@ -41,11 +41,11 @@ func _physics_process(delta: float) -> void:
 
 
 func add_coin() -> void:
-	GameData.add_coin()
+	Gamedata.add_coin()
 
 
 func die() -> void:
-	if death or GameData.has_lava_immunity():
+	if death or Gamedata.has_lava_immunity():
 		return
 
 	death = true
