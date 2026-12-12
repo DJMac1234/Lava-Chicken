@@ -1,7 +1,7 @@
 extends Control
 
 @onready var counter_label: Label = $CounterLabel
-@onready var player: CharacterBody2D = $"../CharacterBody2D"
+@onready var player: CharacterBody2D = get_tree().current_scene.find_child("CharacterBody2D", true, false)
 
 var initial_height: float = 0.0
 var current_height: float = 0.0

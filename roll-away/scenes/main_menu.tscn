@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://b8v2e5rp2k6nr" path="res://scenes/main_menu.gd" id="1_fu7sn"]
 [ext_resource type="Texture2D" uid="uid://diskca5ulll1f" path="res://Assets/Texture/Single Textures/Start Screen.png" id="2_jix8l"]
+[ext_resource type="Texture2D" uid="uid://d08g8x7chsbvj" path="res://Assets/Texture/Single Textures/Start ScreenMute.png" id="3_bqqt6"]
 
 [node name="mainMenu" type="Control" unique_id=500822736]
 layout_mode = 3
@@ -58,7 +59,7 @@ grow_horizontal = 2
 grow_vertical = 2
 flat = true
 
-[node name="volumeEnabled" type="Button" parent="." unique_id=8623546]
+[node name="volumeToggle" type="Button" parent="." unique_id=8623546]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -66,24 +67,9 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -26.0
-offset_top = 236.0
+offset_top = 193.0
 offset_right = 18.0
-offset_bottom = 273.0
-grow_horizontal = 2
-grow_vertical = 2
-flat = true
-
-[node name="volumeDisabled" type="Button" parent="." unique_id=1029076170]
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -26.0
-offset_top = 236.0
-offset_right = 18.0
-offset_bottom = 273.0
+offset_bottom = 230.0
 grow_horizontal = 2
 grow_vertical = 2
 flat = true
@@ -98,7 +84,24 @@ offset_bottom = 683.0
 mouse_filter = 2
 color = Color(0.5372549, 1, 1, 1)
 
+[node name="TextureRectMute" type="TextureRect" parent="." unique_id=10721766]
+z_index = -1
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -353.0
+offset_top = -327.0
+offset_right = 159.0
+offset_bottom = 185.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.3, 1.3)
+mouse_filter = 2
+texture = ExtResource("3_bqqt6")
+
 [connection signal="pressed" from="playButton" to="." method="_on_pressed"]
 [connection signal="pressed" from="settingsButton" to="." method="_on_settings_button_pressed"]
-[connection signal="pressed" from="volumeEnabled" to="." method="_on_volume_enabled_pressed"]
-[connection signal="pressed" from="volumeDisabled" to="." method="_on_volume_disabled_pressed"]
+[connection signal="pressed" from="volumeToggle" to="." method="_on_volume_enabled_pressed"]

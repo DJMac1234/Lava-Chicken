@@ -52,6 +52,7 @@ offset_left = 629.0
 offset_top = 16.0
 offset_right = 839.0
 offset_bottom = 105.0
+flat = true
 
 [node name="speed" type="Control" parent="." unique_id=1611453420]
 anchors_preset = 0

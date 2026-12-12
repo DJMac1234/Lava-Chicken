@@ -1,6 +1,6 @@
 extends Control
 
-
+var volumeState = true
 func _ready() -> void:
 	_sync_audio_buttons()
 
@@ -30,14 +30,20 @@ func _on_settings_button_pressed() -> void:
 	push_warning("Settings scene not found. Create res://settings_menu.tscn or update the path.")
 
 
-func _on_volume_disabled_pressed() -> void:
-	print("sound Enabled")
-	_set_muted(false)
-
 
 func _on_volume_enabled_pressed() -> void:
-	print("sound Disabled")
-	_set_muted(true)
+	print("sound Toggled")
+	if volumeState == true:
+		
+		_set_muted(true)
+		$TextureRectMute.z_index = 1
+		volumeState = false
+	elif volumeState == false:
+		
+		_set_muted(false)
+		$TextureRectMute.z_index = -1
+		volumeState = true
+	
 
 
 func _set_muted(muted: bool) -> void:
