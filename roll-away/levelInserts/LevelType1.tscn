@@ -9,7 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://c83flpmfya70w" path="res://Assets/Texture/Single Textures/tree 3.png" id="7_ymwah"]
 [ext_resource type="Texture2D" uid="uid://chyw3noijf6ca" path="res://Assets/Texture/Single Textures/tree 4.png" id="8_or4lf"]
 [ext_resource type="Texture2D" uid="uid://bly1nri508o07" path="res://Assets/Texture/Single Textures/Dirt.png" id="9_hcja0"]
-[ext_resource type="PackedScene" uid="uid://br4cha16kgj3w" path="res://platform.tscn" id="10_7hlrs"]
+[ext_resource type="PackedScene" uid="uid://br4cha16kgj3w" path="res://scenes/platform.tscn" id="10_7hlrs"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dieic"]
 texture = ExtResource("1_dieic")

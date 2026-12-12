@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bearbfdbdtcai"]
 
-[ext_resource type="Script" uid="uid://d0jduugtel1hu" path="res://settings_menu.gd" id="1_mlw3h"]
+[ext_resource type="Script" uid="uid://d0jduugtel1hu" path="res://scenes/settings_menu.gd" id="1_mlw3h"]
 [ext_resource type="Texture2D" uid="uid://qqjr2fkkqhwp" path="res://Assets/Texture/Single Textures/randomMenu.png" id="2_d0eu6"]
 [ext_resource type="Texture2D" uid="uid://bj6pbm5x1rmp3" path="res://Assets/Texture/Single Textures/background-blue.png" id="3_fiqec"]
 

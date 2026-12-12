@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://4egb6s3kfo2v"]
 
-[ext_resource type="PackedScene" uid="uid://br4cha16kgj3w" path="res://platform.tscn" id="2_6a4s0"]
+[ext_resource type="PackedScene" uid="uid://br4cha16kgj3w" path="res://scenes/platform.tscn" id="2_6a4s0"]
 
 [sub_resource type="GDScript" id="GDScript_y362q"]
 script/source = "extends Node

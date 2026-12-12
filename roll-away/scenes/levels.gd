@@ -1,17 +1,21 @@
 extends Node
 
-@onready var player = $"../CharacterBody2D"
-var levelNumber = 0
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass
-	
+@onready var player: CharacterBody2D = $"../CharacterBody2D"
+
+const LEVEL_CHUNK_SCENE: PackedScene = preload("res://levelInserts/LevelType1.tscn")
+const TRIGGER_STEP_Y: float = -400.0
+const BASE_SPAWN_Y: float = -464.0
+const SPAWN_STEP_Y: float = -1248.0
+
+var level_number: int = 0
 
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	if player.global_position.y < (-400*levelNumber):
-		var level = preload("res://levelInserts/LevelType1.tscn").instantiate()
-		level.position = Vector2(0, (-464+(-1248*levelNumber)))
+func _process(_delta: float) -> void:
+	if not player:
+		return
+
+	if player.global_position.y < TRIGGER_STEP_Y * float(level_number):
+		var level := LEVEL_CHUNK_SCENE.instantiate()
+		level.position = Vector2(0.0, BASE_SPAWN_Y + SPAWN_STEP_Y * float(level_number))
 		add_child(level)
-		levelNumber += 1 
+		level_number += 1
