@@ -2,6 +2,8 @@
 
 [ext_resource type="Script" uid="uid://dtd21sknclkho" path="res://sprite_shop.gd" id="1_3f8ln"]
 [ext_resource type="Texture2D" uid="uid://bj7ogs7omk0nj" path="res://Assets/Texture/Single Textures/SHOP UI 1.png" id="2_5da76"]
+[ext_resource type="Script" uid="uid://ca1qxp2bjsvje" path="res://scenes/speed.gd" id="3_qne5j"]
+[ext_resource type="Script" uid="uid://da60vup4vg1af" path="res://scenes/coins.gd" id="4_j8r0d"]
 
 [node name="spriteShop" type="Control" unique_id=1326397574]
 process_mode = 2
@@ -14,7 +16,7 @@ grow_vertical = 2
 script = ExtResource("1_3f8ln")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=459633790]
-z_index = 4096
+z_index = 200
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -32,20 +34,52 @@ texture = ExtResource("2_5da76")
 
 [node name="purchaceSeed" type="Button" parent="." unique_id=63604432]
 layout_mode = 0
-offset_right = 8.0
-offset_bottom = 8.0
+offset_left = 349.0
+offset_top = 360.0
+offset_right = 500.0
+offset_bottom = 483.0
 
 [node name="purchaceCloud" type="Button" parent="." unique_id=370442751]
 layout_mode = 0
-offset_left = 28.0
-offset_right = 36.0
-offset_bottom = 8.0
+offset_left = 641.0
+offset_top = 361.0
+offset_right = 780.0
+offset_bottom = 490.0
 
 [node name="backButton" type="Button" parent="." unique_id=1188178593]
 layout_mode = 0
-offset_left = 39.0
-offset_right = 47.0
-offset_bottom = 8.0
+offset_left = 629.0
+offset_top = 16.0
+offset_right = 839.0
+offset_bottom = 105.0
+
+[node name="speed" type="Control" parent="." unique_id=1611453420]
+anchors_preset = 0
+script = ExtResource("3_qne5j")
+
+[node name="CounterLabel" type="Label" parent="speed" unique_id=679531399]
+z_index = 500
+layout_mode = 0
+offset_left = 471.0
+offset_top = 141.0
+offset_right = 508.0
+offset_bottom = 164.0
+size_flags_horizontal = 4
+text = "0"
+
+[node name="coins" type="Control" parent="." unique_id=1571776655]
+anchors_preset = 0
+script = ExtResource("4_j8r0d")
+
+[node name="CounterLabel" type="Label" parent="coins" unique_id=448858646]
+z_index = 500
+layout_mode = 0
+offset_left = 747.0
+offset_top = 127.0
+offset_right = 784.0
+offset_bottom = 150.0
+size_flags_horizontal = 4
+text = "0"
 
 [connection signal="pressed" from="purchaceSeed" to="." method="_on_purchace_seed_pressed"]
 [connection signal="pressed" from="purchaceCloud" to="." method="_on_purchace_cloud_pressed"]

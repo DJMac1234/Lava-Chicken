@@ -9,12 +9,12 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	pass
+	used -= 1 * delta
 
 func _on_body_entered(body: Node2D) -> void:
-	if body is CharacterBody2D and used == 0:
+	if body is CharacterBody2D and used <= 0:
 		print("SHOPPING TIME!")
 		get_tree().paused = true
 		var shop_instance = SHOP_SCENE.instantiate()
 		get_tree().current_scene.get_node("Scores").add_child(shop_instance)
-		used = 1
+		used = 2

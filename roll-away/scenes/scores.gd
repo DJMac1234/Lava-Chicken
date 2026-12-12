@@ -1,5 +1,6 @@
 extends CanvasLayer
 
+
 @onready var counter_label: Label = $CounterLabel
 @onready var player: CharacterBody2D = $"../CharacterBody2D"
 

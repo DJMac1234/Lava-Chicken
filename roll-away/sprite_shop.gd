@@ -13,7 +13,9 @@ func _process(delta: float) -> void:
 
 
 func _on_purchace_seed_pressed() -> void:
-	Gamedata.multiplier += 1
+	if Gamedata.coins >= 50:
+		Gamedata.multiplier += 1
+		Gamedata.coins -=50
 
 
 func _on_purchace_cloud_pressed() -> void:

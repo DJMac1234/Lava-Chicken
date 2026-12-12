@@ -7,8 +7,8 @@ func _on_body_entered(body: Node2D) -> void:
 	if body is CharacterBody2D:
 		if body.has_method("add_coin"):
 			body.add_coin()
-		elif has_node("/root/GameData") and GameData.has_method("add_coin"):
-			GameData.add_coin()
+		elif has_node("/root/Gamedata") and Gamedata.has_method("add_coin"):
+			Gamedata.add_coin()
 
 		if pickup_sound:
 			pickup_sound.play()
