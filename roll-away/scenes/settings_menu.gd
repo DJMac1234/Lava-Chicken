@@ -1,15 +1,28 @@
 extends Control
 
 
-# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
-
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
 	pass
 
 
+func _process(_delta: float) -> void:
+	pass
+
+
+func _unhandled_input(event: InputEvent) -> void:
+	if event.is_action_pressed("ui_cancel"):
+		_on_back_button_pressed()
+
+
 func _on_back_button_pressed() -> void:
-	get_tree().change_scene_to_file("res://main_menu.tscn")
+	var candidates: PackedStringArray = [
+		"res://main_menu.tscn",
+		"res://scenes/main_menu.tscn",
+		"res://MainMenu.tscn",
+		"res://scenes/MainMenu.tscn"
+	]
+	for path: String in candidates:
+		if ResourceLoader.exists(path):
+			get_tree().change_scene_to_file(path)
+			return
+	push_warning("Main menu scene not found. Check FileSystem and update the path in settings_menu.gd.")

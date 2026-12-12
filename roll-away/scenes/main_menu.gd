@@ -17,7 +17,17 @@ func _on_pressed() -> void:
 
 
 func _on_settings_button_pressed() -> void:
-	get_tree().change_scene_to_file("res://settings_menu.tscn")
+	var candidates: PackedStringArray = [
+		"res://settings_menu.tscn",
+		"res://scenes/settings_menu.tscn",
+		"res://settings.tscn",
+		"res://scenes/settings.tscn"
+	]
+	for path: String in candidates:
+		if ResourceLoader.exists(path):
+			get_tree().change_scene_to_file(path)
+			return
+	push_warning("Settings scene not found. Create res://settings_menu.tscn or update the path.")
 
 
 func _on_volume_disabled_pressed() -> void:
