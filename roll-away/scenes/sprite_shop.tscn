@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://ps0sginfwebc"]
+
+[ext_resource type="Script" uid="uid://dtd21sknclkho" path="res://sprite_shop.gd" id="1_3f8ln"]
+[ext_resource type="Texture2D" uid="uid://bj7ogs7omk0nj" path="res://Assets/Texture/Single Textures/SHOP UI 1.png" id="2_5da76"]
+
+[node name="spriteShop" type="Control" unique_id=1326397574]
+process_mode = 2
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_3f8ln")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=459633790]
+z_index = 4096
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -308.0
+offset_top = -312.0
+offset_right = 204.0
+offset_bottom = 200.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("2_5da76")
+
+[node name="purchaceSeed" type="Button" parent="." unique_id=63604432]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="purchaceCloud" type="Button" parent="." unique_id=370442751]
+layout_mode = 0
+offset_left = 28.0
+offset_right = 36.0
+offset_bottom = 8.0
+
+[node name="backButton" type="Button" parent="." unique_id=1188178593]
+layout_mode = 0
+offset_left = 39.0
+offset_right = 47.0
+offset_bottom = 8.0
+
+[connection signal="pressed" from="purchaceSeed" to="." method="_on_purchace_seed_pressed"]
+[connection signal="pressed" from="purchaceCloud" to="." method="_on_purchace_cloud_pressed"]
+[connection signal="pressed" from="backButton" to="." method="_on_back_button_pressed"]

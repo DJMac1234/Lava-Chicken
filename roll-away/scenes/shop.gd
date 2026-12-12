@@ -1,6 +1,7 @@
 extends Area2D
 
-
+var used = 0
+const SHOP_SCENE = preload("res://scenes/sprite_shop.tscn")
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass # Replace with function body.
@@ -11,5 +12,9 @@ func _process(delta: float) -> void:
 	pass
 
 func _on_body_entered(body: Node2D) -> void:
-	if body is CharacterBody2D:
+	if body is CharacterBody2D and used == 0:
 		print("SHOPPING TIME!")
+		get_tree().paused = true
+		var shop_instance = SHOP_SCENE.instantiate()
+		get_tree().current_scene.get_node("Scores").add_child(shop_instance)
+		used = 1

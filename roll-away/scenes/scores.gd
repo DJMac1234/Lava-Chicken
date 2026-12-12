@@ -33,7 +33,7 @@ func _process(_delta: float) -> void:
 
 
 func _get_coins() -> int:
-	var game_data: Node = get_node_or_null("/root/GameData")
+	var game_data: Node = get_node_or_null("/root/Gamedata")
 	if game_data and "coins" in game_data:
 		return int(game_data.get("coins"))
 	if player and "coin_count" in player:
@@ -42,7 +42,7 @@ func _get_coins() -> int:
 
 
 func _get_multiplier() -> int:
-	var game_data: Node = get_node_or_null("/root/GameData")
+	var game_data: Node = get_node_or_null("/root/Gamedata")
 	if game_data and "multiplier" in game_data:
 		return int(game_data.get("multiplier"))
 	if player and "multiplier" in player:
