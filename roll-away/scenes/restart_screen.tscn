@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://cr4i6i3xpc6jw"]
+
+[ext_resource type="Script" uid="uid://bylqvn0lmkj2b" path="res://scenes/restart_screen.gd" id="1_krcxg"]
+[ext_resource type="Texture2D" uid="uid://bcqscg20qkq2h" path="res://Assets/Texture/Single Textures/Restart_screen.png" id="2_ysrky"]
+
+[node name="restart_screen" type="Control" unique_id=1981799924]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_krcxg")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=438799958]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -462.0
+offset_top = -338.0
+offset_right = 871.8463
+offset_bottom = 909.6924
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.65, 0.65)
+texture = ExtResource("2_ysrky")
+
+[node name="menuButton" type="Button" parent="." unique_id=1689176463]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -188.0
+offset_top = -87.0
+offset_right = 143.0
+offset_bottom = -39.0
+grow_horizontal = 2
+grow_vertical = 2
+flat = true
+
+[node name="backButton" type="Button" parent="." unique_id=1494653247]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -70.0
+offset_top = 19.0
+offset_right = 30.0
+offset_bottom = 96.0
+grow_horizontal = 2
+grow_vertical = 2
+flat = true
