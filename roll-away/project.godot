@@ -17,7 +17,7 @@ config/icon="res://icon.svg"
 
 [autoload]
 
-Gamedata="*uid://dyltewhji7xex"
+GameData="*uid://dyltewhji7xex"
 AudioManager="*uid://bwih0fnxifko2"
 
 [display]

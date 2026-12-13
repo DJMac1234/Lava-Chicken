@@ -14,6 +14,8 @@
 [ext_resource type="Texture2D" uid="uid://bly1nri508o07" path="res://Assets/Texture/Single Textures/Dirt.png" id="12_dinhu"]
 [ext_resource type="Script" uid="uid://dwoffkov1to3y" path="res://scenes/scores.gd" id="13_kvuet"]
 [ext_resource type="PackedScene" uid="uid://c0kgrl6p7sns3" path="res://scenes/shop.tscn" id="14_trtic"]
+[ext_resource type="Script" uid="uid://weiy8pbf1y3w" path="res://scenes/coin_spawner.gd" id="15_ir15t"]
+[ext_resource type="PackedScene" uid="uid://bf1xvxyolkkam" path="res://scenes/coin.tscn" id="16_ca42v"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ca42v"]
 texture = ExtResource("2_iywne")
@@ -181,3 +183,9 @@ text = "0"
 
 [node name="shop" parent="." unique_id=153295551 instance=ExtResource("14_trtic")]
 position = Vector2(129, -55)
+
+[node name="coinSpawner" type="Node2D" parent="." unique_id=1906918737]
+script = ExtResource("15_ir15t")
+coin_scene = ExtResource("16_ca42v")
+
+[node name="coin" parent="coinSpawner" unique_id=1642111404 instance=ExtResource("16_ca42v")]

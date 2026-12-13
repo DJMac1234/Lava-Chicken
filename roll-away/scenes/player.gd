@@ -43,10 +43,10 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 
 
-func add_coin() -> void:
+func add_coin(amount: int = 25) -> void:
 	var game_data: Node = get_node_or_null("/root/GameData")
-	if game_data and game_data.has_method("add_coin"):
-		game_data.call("add_coin")
+	if game_data:
+		game_data.call("add_coin", amount)
 
 
 const RESTART_SCENE_PATH: String = "res://scenes/restart_screen.tscn"
@@ -68,6 +68,10 @@ func die() -> void:
 
 	if has_node("AnimatedSprite2D") and $AnimatedSprite2D.sprite_frames and $AnimatedSprite2D.sprite_frames.has_animation("burn"):
 		$AnimatedSprite2D.play("burn")
+
+	await get_tree().create_timer(2.6, true).timeout
+	if not is_inside_tree() or get_tree() == null:
+		return
 
 	var screen: Node = _find_restart_screen()
 	print("Found existing restart screen node: ", screen)

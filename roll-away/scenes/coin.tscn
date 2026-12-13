@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bf1xvxyolkkam"]
 
+[ext_resource type="Script" uid="uid://cy4vmprs2aawl" path="res://scenes/coin.gd" id="1_11l1o"]
 [ext_resource type="Texture2D" uid="uid://c0rb4qu51smb8" path="res://Assets/Texture/Single Textures/coin.png" id="1_rwqht"]
 [ext_resource type="AudioStream" uid="uid://dw4qichuvn6yq" path="res://Assets/Audio/Coins.wav" id="2_i64fm"]
 
@@ -99,6 +100,7 @@ animations = [{
 radius = 4.1231055
 
 [node name="coin" type="Area2D" unique_id=1642111404]
+script = ExtResource("1_11l1o")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1036560594]
 sprite_frames = SubResource("SpriteFrames_aq83n")

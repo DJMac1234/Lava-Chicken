@@ -1,23 +1,29 @@
+
 extends Area2D
 
-@onready var pickup_sound: AudioStreamPlayer2D = $PickupSound
+var collected: bool = false
+
+
+func _ready() -> void:
+	body_entered.connect(_on_body_entered)
 
 
 func _on_body_entered(body: Node2D) -> void:
-	if body is CharacterBody2D:
-		if body.has_method("add_coin"):
-			body.add_coin()
-		elif has_node("/root/Gamedata") and Gamedata.has_method("add_coin"):
-			Gamedata.add_coin()
+	if collected:
+		return
 
-		if pickup_sound:
-			pickup_sound.play()
+	if not body.has_method("add_coin"):
+		return
 
-		if has_node("AnimatedSprite2D"):
-			$AnimatedSprite2D.visible = false
-		if has_node("CollisionShape2D"):
-			$CollisionShape2D.set_deferred("disabled", true)
+	collected = true
+	body.call("add_coin", 25)
 
-		await get_tree().create_timer(0.3).timeout
-		if is_inside_tree():
-			queue_free()
+	var data: Node = get_node_or_null("/root/GameData")
+
+	print("GameData found: ", data != null)
+
+	if data != null:
+		print("RUN COINS: ", data.get("coins"))
+		print("TOTAL COINS: ", data.get("total_coins"))
+
+	queue_free()

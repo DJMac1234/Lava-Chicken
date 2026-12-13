@@ -6,6 +6,8 @@ signal back_to_menu_requested
 @onready var _menu_btn: BaseButton = _find_button(["menuButton", "MenuButton", "back_to_menu"])
 @onready var _restart_btn: BaseButton = _find_button(["backButton", "BackButton", "restartButton", "RestartButton"])
 
+var _transitioning: bool = false
+
 
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
@@ -19,19 +21,15 @@ func _ready() -> void:
 		_menu_btn.process_mode = Node.PROCESS_MODE_ALWAYS
 		if not _menu_btn.pressed.is_connected(_on_back_button_pressed):
 			_menu_btn.pressed.connect(_on_back_button_pressed)
-	else:
-		push_warning("menuButton not found inside restart_screen.")
 
 	if _restart_btn:
 		_restart_btn.process_mode = Node.PROCESS_MODE_ALWAYS
 		if not _restart_btn.pressed.is_connected(_on_restart_button_pressed):
 			_restart_btn.pressed.connect(_on_restart_button_pressed)
-	else:
-		push_warning("backButton not found inside restart_screen.")
 
 
 func _unhandled_input(event: InputEvent) -> void:
-	if not is_visible_in_tree():
+	if _transitioning or not is_visible_in_tree():
 		return
 
 	if event is InputEventKey and event.pressed and not event.echo:
@@ -45,6 +43,7 @@ func _unhandled_input(event: InputEvent) -> void:
 
 
 func show_screen() -> void:
+	_transitioning = false
 	visible = true
 	get_tree().paused = true
 
@@ -55,33 +54,45 @@ func hide_screen() -> void:
 
 
 func _on_back_button_pressed() -> void:
-	print("RESTART SCREEN: menuButton pressed -> Main Menu")
-	get_tree().paused = false
+	if _transitioning:
+		return
+	_transitioning = true
 	_reset_run_data()
 	back_to_menu_requested.emit()
 
-	var candidates: PackedStringArray = [
-		"res://main_menu.tscn",
-		"res://scenes/main_menu.tscn",
-		"res://MainMenu.tscn",
-		"res://scenes/MainMenu.tscn"
-	]
-	_change_scene_from_candidates(candidates, "Main menu scene not found.")
+	await _wait_seconds(4.0)
+	if not is_inside_tree() or get_tree() == null:
+		return
+	get_tree().paused = false
+
+	_change_scene_from_candidates(
+		["res://main_menu.tscn", "res://scenes/main_menu.tscn", "res://MainMenu.tscn", "res://scenes/MainMenu.tscn"],
+		"Main menu scene not found."
+	)
 
 
 func _on_restart_button_pressed() -> void:
-	print("RESTART SCREEN: backButton pressed -> Restart")
-	get_tree().paused = false
+	if _transitioning:
+		return
+	_transitioning = true
 	_reset_run_data()
 	restart_requested.emit()
 
-	var candidates: PackedStringArray = [
-		"res://scenes/game.tscn",
-		"res://game.tscn",
-		"res://scenes/Game.tscn",
-		"res://Game.tscn"
-	]
-	_change_scene_from_candidates(candidates, "Game scene not found.")
+	await _wait_seconds(4.0)
+	if not is_inside_tree() or get_tree() == null:
+		return
+	get_tree().paused = false
+
+	_change_scene_from_candidates(
+		["res://scenes/game.tscn", "res://game.tscn", "res://scenes/Game.tscn", "res://Game.tscn"],
+		"Game scene not found."
+	)
+
+
+func _wait_seconds(seconds: float) -> void:
+	var tree := get_tree()
+	if tree:
+		await tree.create_timer(seconds, true).timeout
 
 
 func _change_scene_from_candidates(candidates: PackedStringArray, warning_text: String) -> void:
