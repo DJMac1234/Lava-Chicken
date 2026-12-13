@@ -4,11 +4,11 @@ extends Node
 
 var level
 const LEVEL_CHUNK_SCENE1: PackedScene = preload("res://levelInserts/LevelType1.tscn")
-const LEVEL_CHUNK_SCENE2: PackedScene = preload("res://levelInserts/LevelType3.tscn")
-const LEVEL_CHUNK_SCENE3: PackedScene = preload("res://levelInserts/LevelType4.tscn")
-const LEVEL_CHUNK_SCENE4: PackedScene = preload("res://levelInserts/LevelType1.tscn")
-const LEVEL_CHUNK_SCENE5: PackedScene = preload("res://levelInserts/LevelType1.tscn")
-const LEVEL_CHUNK_SCENE6: PackedScene = preload("res://levelInserts/LevelType1.tscn")
+const LEVEL_CHUNK_SCENE2: PackedScene = preload("res://levelInserts/LevelType2.tscn")
+const LEVEL_CHUNK_SCENE3: PackedScene = preload("res://levelInserts/LevelType3.tscn")
+const LEVEL_CHUNK_SCENE4: PackedScene = preload("res://levelInserts/LevelType4.tscn")
+const LEVEL_CHUNK_SCENE5: PackedScene = preload("res://levelInserts/LevelType5.tscn")
+const LEVEL_CHUNK_SCENE6: PackedScene = preload("res://levelInserts/LevelType6.tscn")
 const TRIGGER_STEP_Y: float = -400.0
 const BASE_SPAWN_Y: float = -464.0
 const SPAWN_STEP_Y: float = -1248.0
