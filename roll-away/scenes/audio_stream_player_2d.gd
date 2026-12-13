@@ -12,5 +12,5 @@ func _process(delta: float) -> void:
 		$AudioStreamPlayer2D.stream = preload("res://Assets/Audio/Gameplay Theme x6 speed.wav")
 	elif GameData.multiplier == 8:
 		$AudioStreamPlayer2D.stream = preload("res://Assets/Audio/Gameplay Theme x8 speed.wav")
-	elif GameData.multiplier == 8:
+	elif GameData.multiplier == 11:
 		$AudioStreamPlayer2D.stream = preload("res://Assets/Audio/Gameplay Theme x11 speed.wav")
