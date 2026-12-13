@@ -1,6 +1,2 @@
-Hello,
-
-Please Read Me.
-
-I love being read :)
-bEN WAS HERE...
+Lava Chicken
+It’s an 8 bit game where you play as a **daring** chicken reaching new heights to escape ever rising lava

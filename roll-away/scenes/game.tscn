@@ -16,6 +16,8 @@
 [ext_resource type="PackedScene" uid="uid://c0kgrl6p7sns3" path="res://scenes/shop.tscn" id="14_trtic"]
 [ext_resource type="Script" uid="uid://weiy8pbf1y3w" path="res://scenes/coin_spawner.gd" id="15_ir15t"]
 [ext_resource type="PackedScene" uid="uid://bf1xvxyolkkam" path="res://scenes/coin.tscn" id="16_ca42v"]
+[ext_resource type="AudioStream" uid="uid://dp602bo0sy55y" path="res://Assets/Audio/Gameplay Theme.wav" id="17_ssvqc"]
+[ext_resource type="Script" uid="uid://cr7pxlup01344" path="res://scenes/audio_stream_player_2d.gd" id="18_264po"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ca42v"]
 texture = ExtResource("2_iywne")
@@ -189,3 +191,8 @@ script = ExtResource("15_ir15t")
 coin_scene = ExtResource("16_ca42v")
 
 [node name="coin" parent="coinSpawner" unique_id=1642111404 instance=ExtResource("16_ca42v")]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=853977648]
+stream = ExtResource("17_ssvqc")
+autoplay = true
+script = ExtResource("18_264po")
