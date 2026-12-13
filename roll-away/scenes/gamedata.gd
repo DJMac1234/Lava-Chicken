@@ -8,7 +8,7 @@ var multiplier: int = 1
 
 
 func start_new_run() -> void:
-	coins = 9999
+	coins = 0
 	multiplier = 1
 	coins_changed.emit(coins, total_coins)
 
