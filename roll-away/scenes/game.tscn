@@ -181,6 +181,3 @@ text = "0"
 
 [node name="shop" parent="." unique_id=153295551 instance=ExtResource("14_trtic")]
 position = Vector2(129, -55)
-
-[node name="shop2" parent="." unique_id=1304680775 instance=ExtResource("14_trtic")]
-position = Vector2(129, -55)

@@ -16,5 +16,6 @@ func _on_body_entered(body: Node2D) -> void:
 		print("SHOPPING TIME!")
 		get_tree().paused = true
 		var shop_instance = SHOP_SCENE.instantiate()
+		shop_instance.add_to_group("shop_ui")
 		get_tree().current_scene.get_node("Scores").add_child(shop_instance)
 		used = 2
