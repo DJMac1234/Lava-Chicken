@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://dtd21sknclkho" path="res://scenes/sprite_shop.gd" id="1_3f8ln"]
 [ext_resource type="Texture2D" uid="uid://bj7ogs7omk0nj" path="res://Assets/Texture/Single Textures/SHOP UI 1.png" id="2_5da76"]
 [ext_resource type="Script" uid="uid://ca1qxp2bjsvje" path="res://scenes/speed.gd" id="3_qne5j"]
-[ext_resource type="Script" uid="uid://da60vup4vg1af" path="res://scenes/coins.gd" id="4_j8r0d"]
+[ext_resource type="Script" uid="uid://bngtmtya2at62" path="res://scenes/coin_label.gd" id="4_qne5j"]
 
 [node name="spriteShop" type="Control" unique_id=1326397574]
 process_mode = 2
@@ -70,7 +70,7 @@ text = "0"
 
 [node name="coins" type="Control" parent="." unique_id=1571776655]
 anchors_preset = 0
-script = ExtResource("4_j8r0d")
+script = ExtResource("4_qne5j")
 
 [node name="CounterLabel" type="Label" parent="coins" unique_id=448858646]
 z_index = 500

@@ -1,4 +1,3 @@
-
 extends CanvasLayer
 
 @onready var counter_label: Label = $CounterLabel

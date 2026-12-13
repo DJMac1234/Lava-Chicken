@@ -12,6 +12,7 @@ var score: int = 0
 
 
 func _ready() -> void:
+	process_mode = Node.PROCESS_MODE_ALWAYS
 	if player:
 		initial_height = -1.0 * player.global_position.y
 		current_height = initial_height
@@ -30,11 +31,10 @@ func _process(_delta: float) -> void:
 		highest_diff = height_diff
 
 	score = int(float(highest_diff) / 16.0)
-	
 
 
 func _get_coins() -> int:
-	var game_data: Node = get_node_or_null("/root/Gamedata")
+	var game_data: Node = get_node_or_null("/root/GameData")
 	if game_data and "coins" in game_data:
 		return int(game_data.get("coins"))
 	if player and "coin_count" in player:
@@ -43,7 +43,7 @@ func _get_coins() -> int:
 
 
 func _get_multiplier() -> int:
-	var game_data: Node = get_node_or_null("/root/Gamedata")
+	var game_data: Node = get_node_or_null("/root/GameData")
 	if game_data and "multiplier" in game_data:
 		return int(game_data.get("multiplier"))
 	if player and "multiplier" in player:
@@ -54,4 +54,6 @@ func _get_multiplier() -> int:
 func _refresh_hud() -> void:
 	var coins: int = _get_coins()
 	if counter_label:
-		counter_label.text = str(coins)
+		var next_text: String = str(coins)
+		if counter_label.text != next_text:
+			counter_label.text = next_text

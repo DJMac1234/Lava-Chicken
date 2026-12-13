@@ -1,29 +1,30 @@
-
 extends Area2D
 
-var collected: bool = false
+@export var coin_value: int = 25
+
+var _collected: bool = false
 
 
 func _ready() -> void:
-	body_entered.connect(_on_body_entered)
+	monitoring = true
+	if not body_entered.is_connected(_on_body_entered):
+		body_entered.connect(_on_body_entered)
 
 
 func _on_body_entered(body: Node2D) -> void:
-	if collected:
+	print("Coin body_entered: ", body.name, " (", body.get_class(), ")")
+	if _collected or not (body is CharacterBody2D):
 		return
 
-	if not body.has_method("add_coin"):
-		return
+	_collected = true
 
-	collected = true
-	body.call("add_coin", 25)
+	var game_data: Node = get_node_or_null("/root/GameData")
+	if game_data and game_data.has_method("add_coin"):
+		game_data.call("add_coin", coin_value)
+	elif game_data and "coins" in game_data:
+		game_data.set("coins", int(game_data.get("coins")) + coin_value)
 
-	var data: Node = get_node_or_null("/root/GameData")
-
-	print("GameData found: ", data != null)
-
-	if data != null:
-		print("RUN COINS: ", data.get("coins"))
-		print("TOTAL COINS: ", data.get("total_coins"))
-
-	queue_free()
+	if has_node("AnimationPlayer") and $AnimationPlayer.has_animation("pickup"):
+		$AnimationPlayer.play("pickup")
+	else:
+		queue_free()
