@@ -10,7 +10,7 @@ extends Node2D
 @export var follow_vertical: bool = false
 
 @export var spawn_interval: float = 1.0
-@export var max_active_coins: int = 10
+@export var max_active_coins: int = 15
 
 @export var check_overlap: bool = true
 @export var min_clearance_radius: float = 12.0

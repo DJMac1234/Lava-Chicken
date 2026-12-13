@@ -1,6 +1,6 @@
 extends Area2D
 
-@export var coin_value: int = 25
+@export var coin_value: int = 10
 
 var _collected: bool = false
 
@@ -23,8 +23,16 @@ func _on_body_entered(body: Node2D) -> void:
 		game_data.call("add_coin", coin_value)
 	elif game_data and "coins" in game_data:
 		game_data.set("coins", int(game_data.get("coins")) + coin_value)
-
+	
+	$AudioStreamPlayer2D.play()
+	
 	if has_node("AnimationPlayer") and $AnimationPlayer.has_animation("pickup"):
 		$AnimationPlayer.play("pickup")
+		await $AnimationPlayer.animation_finished
 	else:
-		queue_free()
+		visible = false
+		set_deferred("monitoring", false)
+	
+	if $AudioStreamPlayer2D.playing:
+		await $AudioStreamPlayer2D.finished
+	queue_free()

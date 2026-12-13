@@ -8,7 +8,7 @@ var multiplier: int = 1
 
 
 func start_new_run() -> void:
-	coins = 50000
+	coins = 9999
 	multiplier = 1
 	coins_changed.emit(coins, total_coins)
 
@@ -20,4 +20,4 @@ func add_coin(amount: int = 25) -> void:
 
 
 func has_lava_immunity() -> bool:
-	return multiplier >= 11
+	return multiplier >= 100

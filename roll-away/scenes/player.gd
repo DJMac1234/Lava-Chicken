@@ -25,14 +25,14 @@ func _physics_process(delta: float) -> void:
 		base_speed + float(mult - 1) * speed_per_clock,
 		max_speed
 	)
-
+	$AnimatedSprite2D.speed_scale = current_speed/base_speed
 	var direction := Input.get_axis("ui_left", "ui_right")
 	if direction != 0.0:
 		velocity.x = direction * current_speed
 		$AnimatedSprite2D.flip_h = direction > 0.0
 	else:
 		velocity.x = move_toward(velocity.x, 0.0, current_speed)
-
+	move_and_slide()
 	if not is_on_floor():
 		$AnimatedSprite2D.play("jumpUp")
 	elif direction != 0.0:
@@ -40,7 +40,7 @@ func _physics_process(delta: float) -> void:
 	else:
 		$AnimatedSprite2D.play("idle")
 
-	move_and_slide()
+	
 
 
 func add_coin(amount: int = 25) -> void:
