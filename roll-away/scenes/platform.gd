@@ -1,6 +1,6 @@
 extends StaticBody2D
 var move_offset: Vector2 = Vector2(200, 0)
-var duration: int = randi_range(2, 8)
+var duration: int = randi_range(2, 10)
 
 func _ready() -> void:
 	var tween = create_tween().set_loops()

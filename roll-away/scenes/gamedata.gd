@@ -1,6 +1,6 @@
 extends Node
 
-var coins: int = 500
+var coins: int = 500000
 var total_coins: int = 0
 var multiplier: int = 1
 
